@@ -1,11 +1,11 @@
 {
   "channel": "production",
-  "version": "3.2645.92",
-  "tag": "windows-v3.2645.92",
-  "installer_url": "https://github.com/sidey-app/SIDEY/releases/download/windows-v3.2645.92/SIDEY-Windows-arm64-v3.2645.92-Setup.exe",
-  "sha256": "64091baa128d17251f16ff0e6d1e3f95a34c6ae6ddc0060ccd023e893420dd65",
+  "version": "3.2648.33",
+  "tag": "windows-v3.2648.33",
+  "installer_url": "https://github.com/sidey-app/SIDEY/releases/download/windows-v3.2648.33/SIDEY-Windows-arm64-v3.2648.33-Setup.exe",
+  "sha256": "bf012a1d1896d04652bd352cd6edc9ff5a168c159e500016799444810298e389",
   "incremental": {
-    "manifest_url": "https://github.com/sidey-app/SIDEY/releases/download/windows-v3.2645.92/SIDEY-Windows-arm64-v3.2645.92-Update.json",
-    "sha256": "ff8b40ea447f7b4ba3274857f623c23d75c0a32a580a7fdee7d54fd141331643"
+    "manifest_url": "https://github.com/sidey-app/SIDEY/releases/download/windows-v3.2648.33/SIDEY-Windows-arm64-v3.2648.33-Update.json",
+    "sha256": "934f0285bc4bd0c63544326157d62a24e77f7497bdde9ebb9bcef96613dfcbcc"
   }
 }
